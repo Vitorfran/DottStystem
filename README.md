@@ -1,1 +1,1 @@
-Pagina da Dottsystem , cuida para cuidar 
+Dottsystem page, care to care
